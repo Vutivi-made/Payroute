@@ -178,6 +178,8 @@ mvn test
 
 ## Screenshots
 
+Please check the screenshot folder for the  screenshots illustrating the following:
+
 * Successful Postman payment request
 * PostgreSQL transaction record
 * Project structure in IntelliJ
